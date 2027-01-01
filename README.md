@@ -24,8 +24,8 @@ Every choice is made on a validation split, and the official test set is used **
 
 | Model | Accuracy | Macro-F1 | 95% CI (bootstrap) | McNemar p vs binary BoW |
 |---|---|---|---|---|
-| Majority class | 0.250 | 0.100 | 0.097 – 0.103 | — |
-| Binary BoW + LogReg | 0.905 | 0.905 | 0.898 – 0.911 | — |
+| Majority class | 0.250 | 0.100 | 0.097 – 0.103 | ---|
+| Binary BoW + LogReg | 0.905 | 0.905 | 0.898 – 0.911 | ---|
 | **TF-IDF 1–2 gram + LogReg** | 0.920 | 0.920 | 0.913 – 0.925 | 1.3e-10 |
 | GloVe (IDF-weighted) + LogReg | 0.892 | 0.892 | 0.884 – 0.899 | 1.8e-05 |
 | MiniLM (frozen) + LogReg | 0.895 | 0.895 | 0.888 – 0.901 | 2.4e-03 |
@@ -35,7 +35,7 @@ Every choice is made on a validation split, and the official test set is used **
 |---|---|---|---|---|---|---|---|---|
 | LDA | 4 | 0.027 | 0.472 | 0.850 | 0.432 | 0.327 | 0.270 | 0% |
 | LDA | 16 | 0.073 | 0.570 | 0.705 | 0.380 | 0.355 | 0.204 | 0% |
-| BERTopic (auto) | 103 | — | — | 0.612 | — | 0.383 | 0.105 | 33.6% |
+| BERTopic (auto) | 103 | --- | --- | 0.612 | --- | 0.383 | 0.105 | 33.6% |
 | BERTopic (reduced to K=16) | 15 | −0.137 | 0.402 | **0.984** | 0.408 | **0.543** | **0.593** | 33.6% |
 
 - **Classification:** fine-tuning wins clearly. TF-IDF with bigrams beats averaged static embeddings and frozen MiniLM.
